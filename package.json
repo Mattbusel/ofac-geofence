@@ -1,0 +1,43 @@
+{
+  "name": "ofac-geofence",
+  "version": "0.1.0",
+  "description": "IP geofence for OFAC comprehensively sanctioned jurisdictions. Free: Iran, North Korea, Cuba (RIR stats, IPv4+IPv6). Region feed for Crimea, so-called DNR/LNR: https://tensorust.com/geofence",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "data",
+    "docs",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ofac",
+    "sanctions",
+    "geofence",
+    "geoblock",
+    "geoip",
+    "crimea",
+    "compliance",
+    "ip",
+    "rfc8805"
+  ],
+  "homepage": "https://tensorust.com/geofence",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mattbusel/ofac-geofence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mattbusel/ofac-geofence/issues"
+  },
+  "author": "Tensorust LLC",
+  "license": "MIT",
+  "funding": "https://tensorust.com/geofence"
+}
